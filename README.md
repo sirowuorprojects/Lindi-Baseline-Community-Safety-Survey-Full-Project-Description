@@ -218,7 +218,7 @@ Among those with an opinion, **94.7%** rate peace structures as effective, compa
 ##  Author
 
 **[ISAAC OWUOR OMBEDHO]**
-[Your Title, e.g. Data Analyst / Monitoring & Evaluation Specialist / Researcher]
+[Data Analyst / Monitoring & Evaluation Specialist / Researcher]
 
  Email: kowuorisaac20@gmail.com
 
