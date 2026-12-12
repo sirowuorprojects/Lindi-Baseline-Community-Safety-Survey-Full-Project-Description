@@ -1,4 +1,4 @@
-# 🏘️ Baseline Community Safety Perception Survey: Lindi, Kibera
+# Baseline Community Safety Perception Survey: Lindi, Kibera
 
 ![Status](https://img.shields.io/badge/status-completed-brightgreen)
 ![Respondents](https://img.shields.io/badge/respondents-387-blue)
@@ -45,7 +45,7 @@ I led the project from start to finish:
 
 ---
 
-## 🎯 Objectives
+##  Objectives
 
 ### General Objective
 To establish a baseline understanding of community perceptions of safety and security in Lindi, Kibera.
@@ -61,7 +61,7 @@ To establish a baseline understanding of community perceptions of safety and sec
 
 ---
 
-## 🗂️ Project Structure
+##  Project Structure
 
 ```
 Lindi-Community-Safety-Survey/
@@ -98,7 +98,7 @@ Lindi-Community-Safety-Survey/
 
 ---
 
-## 🛠️ Methodology
+##  Methodology
 
 ### 1. Survey Design
 I designed the questionnaire and built it on **SurveyMars**. It combines:
@@ -144,15 +144,15 @@ I trained the data collectors on:
 
 ---
 
-## 📊 Key Findings
+##  Key Findings
 
-### 🌗 Safety depends heavily on time of day
+###  Safety depends heavily on time of day
 Almost 9 in 10 residents (**89.9%**) feel safe walking alone during the day, but only about 1 in 4 (**26.9%**) feel safe after dark. The difference is very large (Cohen's d ≈ 2).
 
-### ⚠️ Incidents are common
+###  Incidents are common
 **72.9%** of respondents said they, or someone they know, experienced at least one safety incident in the last 6 months. **Theft/robbery** was the most common (**59.4%**).
 
-### 🤝 Residents turn to people they know first
+###  Residents turn to people they know first
 **82.9%** go first to elders or family/friends, and only **14.0%** to the police or community policing group.
 
 ### 🕊️ Peace structures are trusted more than the police
@@ -161,13 +161,13 @@ Among those with an opinion, **94.7%** rate peace structures as effective, compa
 ### 📣 Awareness gaps exist
 **70.8%** know of peace structures, but only **17.6%** know of women's groups.
 
-### 🚧 Main challenges and solutions
+###  Main challenges and solutions
 - Biggest challenges: **unemployment (88.9%)** and **drugs and alcohol (77.8%)**
 - Most helpful interventions: **sports (77.0%)** and **improved lighting (54.8%)**
 
 ---
 
-## 💡 Recommendations
+##  Recommendations
 
 1. **Improve street lighting** in high-risk areas to address the night-time safety gap.
 2. **Strengthen links between police and residents**, since most people turn first to informal contacts.
@@ -178,7 +178,7 @@ Among those with an opinion, **94.7%** rate peace structures as effective, compa
 
 ---
 
-## ⚠️ Limitations
+##  Limitations
 
 - Findings are based on self-reported perceptions and may be affected by recall or social desirability bias.
 - Results apply to Lindi and may not generalise to other parts of Kibera.
@@ -187,7 +187,7 @@ Among those with an opinion, **94.7%** rate peace structures as effective, compa
 
 ---
 
-## 🔒 Ethics and Data Protection
+##  Ethics and Data Protection
 
 - Participation was voluntary and informed consent was obtained.
 - Responses are confidential, and no personally identifying information is shared in this repository.
@@ -195,7 +195,7 @@ Among those with an opinion, **94.7%** rate peace structures as effective, compa
 
 ---
 
-## 🧰 Tools Used
+##  Tools Used
 
 | Stage | Tool |
 |---|---|
@@ -206,7 +206,7 @@ Among those with an opinion, **94.7%** rate peace structures as effective, compa
 
 ---
 
-## ▶️ How to Reproduce
+##  How to Reproduce
 
 1. Review the questionnaire in `01_survey_design/`.
 2. Follow the cleaning steps in `03_data_cleaning/cleaning_log.xlsx`.
@@ -215,21 +215,21 @@ Among those with an opinion, **94.7%** rate peace structures as effective, compa
 
 ---
 
-## 👤 Author
+##  Author
 
 **[ISAAC OWUOR OMBEDHO]**
 [Your Title, e.g. Data Analyst / Monitoring & Evaluation Specialist / Researcher]
 
-📧 Email: kowuorisaac20@gmail.com
+ Email: kowuorisaac20@gmail.com
 
 *Survey designer · Data collector trainer · Data cleaning and statistical analysis*
 
 ---
 
-## 📄 License
+##  APPROVED
 
-[Choose one, e.g. MIT for code or CC BY 4.0 for the report] © [2025] [ISAAC OWUOR OMBEDHO]
+ © [2025] [ISAAC OWUOR OMBEDHO]
 
 ---
 
-⭐ *If you find this project useful, please consider giving it a star.*
+ *If you find this project useful, please consider giving it a star.*
