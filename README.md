@@ -7,7 +7,7 @@
 
 ---
 
-## 📌 Project Overview
+##  Project Overview
 
 This project is a **baseline study of how residents of Lindi Location, Kibera (Nairobi, Kenya) perceive safety and security in their community**. The findings are meant to guide future community safety programmes and actions.
 
