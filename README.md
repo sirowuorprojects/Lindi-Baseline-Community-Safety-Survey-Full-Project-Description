@@ -1,6 +1,5 @@
 # Lindi Community Safety Perception Baseline Survey
-
-**Level:** Intermediate  
+ 
 **Location:** Lindi Location, Kibera, Nairobi County, Kenya  
 **Partner / Context:** Amani Kibera CBO  
 **Sample Size:** 387 residents (`n = 387`)
