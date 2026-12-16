@@ -119,12 +119,23 @@ Lindi-Community-Safety-Survey/
 │   └── tables/
 ├── 05_reports/
 │   ├── Lindi_Community_Safety_Baseline_Presentation.pptx Limitations, Ethics & Reproduction
+
 ---
-Limitations: Cross-sectional self-reported survey data is subject to recall and social-desirability bias; Q9 captures exposure (self or someone known) rather than individual victimization rates; confidence intervals assume simple random sampling; and findings are specific to Lindi Location rather than all of Kibera.
+Limitations:
+Cross-sectional self-reported survey data is subject to recall and social-desirability bias;
+Q9 captures exposure (self or someone known) rather than individual victimization rates;
+confidence intervals assume simple random sampling;
+findings are specific to Lindi Location rather than all of Kibera.
 
-Ethics & Privacy: Participation was voluntary with informed consent. Only aggregated, de-identified outputs are shared publicly; raw respondent-level microdata is excluded to protect participant privacy.
+---
+Ethics & Privacy:
+Participation was voluntary with informed consent.
+Only aggregated, de-identified outputs are shared publicly;
+raw respondent-level microdata is excluded to protect participant privacy.
 
-Reproducibility: Review 01_survey_design/questionnaire.pdf, apply cleaning rules documented in 03_data_cleaning/cleaning_log.xlsx, execute 04_analysis/analysis_syntax.sps in SPSS, and cross-check outputs against 04_analysis/output/ and 05_reports/Lindi_Community_Safety_Baseline_Presentation.pptx.
+---
+Reproducibility:
+Review 01_survey_design/questionnaire.pdf, apply cleaning rules documented in 03_data_cleaning/cleaning_log.xlsx, execute 04_analysis/analysis_syntax.sps in SPSS, and cross-check outputs against 04_analysis/output/ and 05_reports/Lindi_Community_Safety_Baseline_Presentation.pptx.
 │   └── Lindi_Baseline_Statistical_Analysis.pdf
 └── docs/
     └── images/
