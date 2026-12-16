@@ -119,6 +119,7 @@ Lindi-Community-Safety-Survey/
 │   └── tables/
 ├── 05_reports/
 │   ├── Lindi_Community_Safety_Baseline_Presentation.pptx Limitations, Ethics & Reproduction
+---
 Limitations: Cross-sectional self-reported survey data is subject to recall and social-desirability bias; Q9 captures exposure (self or someone known) rather than individual victimization rates; confidence intervals assume simple random sampling; and findings are specific to Lindi Location rather than all of Kibera.
 
 Ethics & Privacy: Participation was voluntary with informed consent. Only aggregated, de-identified outputs are shared publicly; raw respondent-level microdata is excluded to protect participant privacy.
@@ -127,3 +128,4 @@ Reproducibility: Review 01_survey_design/questionnaire.pdf, apply cleaning rules
 │   └── Lindi_Baseline_Statistical_Analysis.pdf
 └── docs/
     └── images/
+---
